@@ -158,7 +158,7 @@ export function TestimonialForm() {
           <p className="mt-1 text-xs text-black/45">Up to 500 characters.</p>
         </div>
 
-        <div>
+        {/* <div>
           <label
             htmlFor="testimonial-photo"
             className="mb-1.5 block text-sm font-medium"
@@ -175,7 +175,7 @@ export function TestimonialForm() {
           <p className="mt-1 text-xs text-black/45">
             Optional. JPG, PNG, or WebP; maximum 3 MB.
           </p>
-        </div>
+        </div> */}
 
         <div>
           <label
