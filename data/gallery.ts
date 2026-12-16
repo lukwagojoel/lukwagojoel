@@ -1,22 +1,111 @@
 export type GallerySize = "sm" | "wide" | "tall" | "lg";
+export type GalleryCategory = "Cars" | "Nature" | "Myself" | "Gym" | "Buildings";
 
 export interface GalleryItem {
   id: string;
   src: string;
   title: string;
-  category: string;
+  alt: string;
+  category: GalleryCategory;
   size: GallerySize;
 }
 
-// Swap the picsum placeholders for real files in /public when you have them.
 export const GALLERY_ITEMS: GalleryItem[] = [
-  { id: "g1", src: "/me24.jpg", title: "Dashboard Concept", category: "UI", size: "lg" },
-  { id: "g2", src: "/me25.jpg", title: "Studio Setup", category: "Snapshots", size: "sm" },
-  { id: "g3", src: "https://picsum.photos/seed/joel-gfx-1/1600/1600", title: "Type Study", category: "Graphics", size: "sm" },
-  { id: "g4", src: "https://picsum.photos/seed/joel-exp-1/1600/3200", title: "Shader Test", category: "Experiments", size: "tall" },
-  { id: "g5", src: "/me25.jpg", title: "Mobile Flow", category: "UI", size: "wide" },
-  { id: "g6", src: "https://picsum.photos/seed/joel-gfx-2/1600/1600", title: "Poster Draft", category: "Graphics", size: "sm" },
-  { id: "g7", src: "/me3.jpg", title: "Gym Log", category: "Snapshots", size: "sm" },
-  { id: "g8", src: "/me2.jpg", title: "Particle Field", category: "Experiments", size: "tall" },
-  { id: "g9", src: "https://picsum.photos/seed/joel-ui-3/2400/2400", title: "Component Library", category: "UI", size: "lg" },
+  {
+    id: "kampala-charm-towers",
+    src: "/gallery/kampala%20-%20charmtowers.jpg",
+    title: "Charm Towers, Kampala",
+    alt: "Charm Towers rising above the streets of Kampala",
+    category: "Buildings",
+    size: "lg",
+  },
+  {
+    id: "kampala-charm-towers-two",
+    src: "/gallery/kampala%20charmtowers%202.jpg",
+    title: "Charm Towers in Kampala",
+    alt: "A second view of Charm Towers in Kampala",
+    category: "Buildings",
+    size: "sm",
+  },
+  {
+    id: "kampala-dtb-bank",
+    src: "/gallery/kampala%20dtb%20bank.jpg",
+    title: "DTB Bank, Kampala",
+    alt: "The DTB Bank building in Kampala",
+    category: "Buildings",
+    size: "tall",
+  },
+  {
+    id: "kireka-gym",
+    src: "/gallery/kireka%20gym.jpg",
+    title: "Inside Kireka Gym",
+    alt: "A view inside a gym in Kireka",
+    category: "Gym",
+    size: "tall",
+  },
+  // {
+  //   id: "bicep-flex",
+  //   src: "/gallery/me%20flexing%20my%20bicep.jpg",
+  //   title: "Bicep Flex",
+  //   alt: "A close-up of me flexing my bicep",
+  //   category: "Gym",
+  //   size: "wide",
+  // },
+  {
+    id: "programming",
+    src: "/gallery/me%20programming.jpg",
+    title: "At My Desk",
+    alt: "Me working on a programming project at my desk",
+    category: "Myself",
+    size: "lg",
+  },
+  {
+    id: "bottle",
+    src: "/gallery/my%20bottle.jpg",
+    title: "My Bottle",
+    alt: "A personal bottle from my everyday essentials",
+    category: "Myself",
+    size: "sm",
+  },
+  {
+    id: "patek",
+    src: "/gallery/my%20patek.jpg",
+    title: "My Patek",
+    alt: "My Patek watch",
+    category: "Myself",
+    size: "sm",
+  },
+  {
+    id: "sky",
+    src: "/gallery/sky.jpg",
+    title: "Open Sky",
+    alt: "A view of the open sky",
+    category: "Nature",
+    size: "sm",
+  },
+  {
+    id: "night-car-dealership",
+    src: "/gallery/night%20car%20delership.jpg",
+    title: "Cars at Night",
+    alt: "Cars displayed outside a dealership at night",
+    category: "Cars",
+    size: "wide",
+  },
+  
+  {
+    id: "night-sky",
+    src: "/gallery/night%20sky.jpg",
+    title: "Night Sky",
+    alt: "The sky after dark",
+    category: "Nature",
+    size: "tall",
+  },
+  {
+    id: "sky-two",
+    src: "/gallery/sky2.jpg",
+    title: "Sky in the Evening",
+    alt: "A second view of the sky",
+    category: "Nature",
+    size: "tall",
+  },
 ];

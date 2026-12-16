@@ -1,8 +1,16 @@
 import { NAV_LINKS, SOCIAL_LINKS } from "@/data/Navigation";
 import Link from "next/link";
 import { Plus_Jakarta, playwrite } from "@/lib/fonts";
+import { FaGithub, FaLinkedinIn, FaTiktok, FaYoutube } from "react-icons/fa6";
 
 const linkClass = `${Plus_Jakarta.className} text-sm leading-none text-black/60 transition-colors hover:text-black`;
+
+const socialIcons = {
+  Linkedin: FaLinkedinIn,
+  Github: FaGithub,
+  Youtube: FaYoutube,
+  Tiktok: FaTiktok,
+} as const;
 
 export function Footer() {
   return (
@@ -40,19 +48,25 @@ export function Footer() {
 
           <div>
             <h2 className="text-sm font-semibold text-black">Elsewhere</h2>
-            <ul className="mt-3 space-y-2">
-              {SOCIAL_LINKS.map((s) => (
-                <li key={s.href}>
-                  <a
-                    href={s.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={linkClass}
-                  >
-                    {s.label}
-                  </a>
-                </li>
-              ))}
+            <ul className="mt-3 flex items-center gap-3">
+              {SOCIAL_LINKS.map((s) => {
+                const Icon = socialIcons[s.label as keyof typeof socialIcons];
+
+                return (
+                  <li key={s.href}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={s.label}
+                      title={s.label}
+                      className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-black/60 transition-colors hover:border-black/30 hover:bg-black hover:text-white"
+                    >
+                      <Icon aria-hidden="true" className="h-4 w-4" />
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </div>

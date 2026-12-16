@@ -3,16 +3,26 @@ import { GALLERY_ITEMS } from "@/data/gallery";
 import { Gallery } from "@/components/pages/gallery";
 
 const description =
-  "A visual showcase of UI designs, creative development experiments, graphics, and technical snapshots.";
+  "Photos of cars, nature, myself, the gym, and buildings around Kampala.";
+const previewImage = GALLERY_ITEMS[0];
 
 export const metadata: Metadata = {
   title: "Gallery | Lukwago Joel",
   description,
   alternates: { canonical: "/gallery" },
   openGraph: {
+    type: "website",
     title: "Gallery | Lukwago Joel",
     description,
     url: "/gallery",
+    siteName: "Lukwago Joel",
+    images: [{ url: previewImage.src, alt: previewImage.alt }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gallery | Lukwago Joel",
+    description,
+    images: [previewImage.src],
   },
 };
 
@@ -22,7 +32,8 @@ export default function GalleryPage() {
     "@type": "ImageGallery",
     name: "Lukwago Joel Visual Gallery",
     url: "https://lukwagojoel.com/gallery",
-    description: "Visual portfolio and design archives by Lukwago Joel.",
+    description,
+    image: GALLERY_ITEMS.map((item) => `https://lukwagojoel.com${item.src}`),
   };
 
   return (
@@ -37,7 +48,7 @@ export default function GalleryPage() {
           Gallery
         </h1>
         <p className="mt-5 max-w-md text-lg leading-relaxed text-black/60">
-          UI designs, experiments, graphics and snapshots.
+          I love photography and capturing moments. Here are some of the shots i've taken.
         </p>
 
         <div className="mt-12">

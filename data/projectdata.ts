@@ -196,6 +196,42 @@ export const projects: Project[] = [
 
   // ── Websites ────────────────────────────────────────────
   {
+    id: "varam-sickle-cell-foundation",
+    slug: "varam-sickle-cell-foundation",
+    logo: "/projects/varam.jpg",
+    name: "Varam Sickle Cell Foundation",
+    tagline: "Hope & healthcare for sickle cell patients",
+    description:
+      "Website for a Soroti-based foundation fighting sickle cell disease, presenting its programmes, events, volunteer sign-up and donations.",
+    category: "website",
+    platforms: ["web"],
+    role: "Solo Developer & Lead",
+    projectType: "client",
+    visibility: "public",
+    order: 9,
+    url: "https://www.varamsicklecell.org",
+    links: [web("www.varamsicklecell.org", "varamsicklecell.org")],
+    stack: ["React", "TypeScript", "JavaScript", "Git"],
+  },
+  {
+    id: "beyond-the-pain-initiative",
+    slug: "beyond-the-pain-initiative",
+    logo: "/projects/bepin.png",
+    name: "Beyond the Pain Initiative",
+    tagline: "Living Beyond Pain, Inspiring Hope",
+    description:
+      "Website for a Soroti-based foundation fighting sickle cell disease, presenting its programmes, events, volunteer sign-up and donations.",
+    category: "website",
+    platforms: ["web"],
+    role: "Solo Developer & Lead",
+    projectType: "client",
+    visibility: "public",
+    order: 9,
+    url: "https://bepinug.org",
+    links: [web("www.bepinug.org", "bepinug.org")],
+    stack: ["React", "TypeScript", "JavaScript", "Git"],
+  },
+  {
     id: "wealth-builders-academy",
     slug: "wealth-builders-academy",
     logo: "/projects/tce.png",
@@ -249,24 +285,7 @@ export const projects: Project[] = [
     links: [web("www.tamunaturalproducts.com", "tamunaturalproducts.com")],
     stack: ["React", "TypeScript", "JavaScript", "Git", "Custom CMS", "Firebase", "Firestore", "Firebase Auth"],
   },
-  {
-    id: "varam-sickle-cell-foundation",
-    slug: "varam-sickle-cell-foundation",
-    logo: "/projects/varam.jpg",
-    name: "Varam Sickle Cell Foundation",
-    tagline: "Hope & healthcare for sickle cell patients",
-    description:
-      "Website for a Soroti-based foundation fighting sickle cell disease, presenting its programmes, events, volunteer sign-up and donations.",
-    category: "website",
-    platforms: ["web"],
-    role: "Solo Developer & Lead",
-    projectType: "client",
-    visibility: "public",
-    order: 9,
-    url: "https://www.varamsicklecell.org",
-    links: [web("www.varamsicklecell.org", "varamsicklecell.org")],
-    stack: ["React", "TypeScript", "JavaScript", "Git"],
-  },
+  
   {
     id: "parpac-africa",
     slug: "parpac-africa",
