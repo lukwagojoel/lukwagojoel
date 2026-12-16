@@ -3,11 +3,34 @@ import Link from "next/link";
 import { TestimonialForm } from "@/components/TestimonialForm";
 
 export const metadata: Metadata = {
-  title: "Share a Testimonial",
+  title: "Share Your Testimonial",
   description:
-    "Share your experience working with Lukwago Joel. Add a message, profile photo, and optional social profile.",
+    "Share your experience working with Lukwago Joel. Leave a message, with an optional photo and social profile.",
   alternates: { canonical: "/testimonials/submit" },
-  robots: { index: false, follow: false },
+  keywords: ["testimonial", "share your experience", "Lukwago Joel", "Uganda"],
+  openGraph: {
+    type: "website",
+    title: "Share Your Testimonial | Lukwago Joel",
+    description:
+      "Leave a few words about your experience working with Lukwago Joel.",
+    url: "/testimonials/submit",
+    siteName: "Lukwago Joel",
+    images: [
+      {
+        url: "/testimonials/submit/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Share your experience working with Lukwago Joel",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Share Your Testimonial | Lukwago Joel",
+    description:
+      "Leave a few words about your experience working with Lukwago Joel.",
+    images: ["/testimonials/submit/opengraph-image"],
+  },
 };
 
 export default function SubmitTestimonialPage() {
