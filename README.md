@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:A855F7&height=220&section=header&text=Lukwago%20Joel&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Entrepreneur%20%7C%20Fashion%20Stylist&descAlignY=55&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:A855F7&height=220&section=header&text=Lukwago%20Joel&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Entrepreneur%20%7C%20&descAlignY=55&descSize=18" width="100%" />
 
 <a href="https://lukwagojoel.com">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+cloud+platforms+for+African+SACCOs+%26+lenders;Founder+%40+Microsolvant;Engineering+meets+discipline." alt="Typing SVG" />
@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm a **Software Engineer**, **Entrepreneur**, and **Fashion Stylist** based in Kampala, Uganda. I specialize in building scalable web applications, mobile platforms, and integrating AI workflows to create real-world business value.
+I'm a **Software Engineer** & **Entrepreneur** based in Kampala, Uganda. I specialize in building scalable web applications, mobile platforms, and integrating AI workflows to create real-world business value.
 
 <br/>
 
