@@ -28,7 +28,7 @@ I'm a **Software Engineer**, **Entrepreneur**, and **Fashion Stylist** based in 
       </a>
     </td>
   </tr>
-  <tr>
+  <!-- <tr>
     <td width="70%">
       <b><a href="https://github.com">Prizmux</a></b> — Developer Ecosystem<br/>
       <sub>A comprehensive developer ecosystem focusing on production-ready tools, components, and CLI utilities.</sub>
@@ -38,7 +38,7 @@ I'm a **Software Engineer**, **Entrepreneur**, and **Fashion Stylist** based in 
         <img src="https://img.shields.io/badge/View-Prizmux-A855F7?style=for-the-badge&logo=github&logoColor=white" />
       </a>
     </td>
-  </tr>
+  </tr> -->
   <tr>
     <td width="70%">
       <b>Holy Battle Front &amp; Believers Hall</b><br/>
