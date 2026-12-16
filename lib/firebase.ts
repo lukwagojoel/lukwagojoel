@@ -14,7 +14,7 @@ const firebaseConfig = {
 
 const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 const db = getFirestore(app);
-let storage;
+let storage: ReturnType<typeof getStorage> | undefined;
 try {
   storage = getStorage(app);
 } catch (e) {
